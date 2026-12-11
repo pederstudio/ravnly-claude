@@ -1,0 +1,14 @@
+{
+  "name": "ravnly-live",
+  "version": "0.1.0",
+  "description": "Forbinder Claude med Ravnly: følg møder, mens de foregår, søg i tidligere møder, og start/stop live-transskribering. Alt bliver på din Mac.",
+  "author": {
+    "name": "Ravnly"
+  },
+  "keywords": [
+    "ravnly",
+    "møder",
+    "transskribering",
+    "live"
+  ]
+}

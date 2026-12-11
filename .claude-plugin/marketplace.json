@@ -1,0 +1,16 @@
+{
+  "name": "ravnly",
+  "owner": {
+    "name": "Ravnly"
+  },
+  "metadata": {
+    "description": "Ravnly – lokal transskribering af møder på Mac"
+  },
+  "plugins": [
+    {
+      "name": "ravnly-live",
+      "source": "./ravnly-live",
+      "description": "Lad Claude følge dine møder live og søge i tidligere møder via Ravnly"
+    }
+  ]
+}
